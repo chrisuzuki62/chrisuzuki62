@@ -1,6 +1,6 @@
 # Hi, I'm Chris Suzuki 👋
 
-**Robotics Engineer** | MS Mechanical Engineering, Carnegie Mellon (CERLAB) | Bay Area, CA
+**Robotics Engineer** | MS Mechanical Engineering, Carnegie Mellon (CERLAB) | Pitt, PA
 I build autonomous robots with ROS and C++: UAV exploration and planning at CMU, custom factory and construction robots at YKK AP.
 
 📫 chrisuzuki62@gmail.com · [LinkedIn](https://www.linkedin.com/in/chrisuzuki62/)
