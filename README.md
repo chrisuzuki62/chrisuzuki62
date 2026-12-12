@@ -48,4 +48,4 @@ I build autonomous robots with ROS and C++: UAV exploration and planning at CMU,
 
 ---
 
-*Open to robotics engineering roles in the Bay Area.*
+*Open to robotics engineering roles in the United States.*
