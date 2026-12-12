@@ -20,7 +20,7 @@ I build autonomous robots with ROS and C++: UAV exploration and planning at CMU,
 |---|---|---|
 | [**global_planner**](https://github.com/Zhefan-Xu/global_planner) | C++/ROS library of RRT, RRT*, and a heuristic-PRM exploration planner on Octomap. Co-authored at CERLAB. Basis of the ICRA 2024 paper (18–39% shorter paths, 15–23% faster exploration than TARE in simulation). | C++, ROS, Octomap |
 | [**CERLAB UAV Autonomy Framework**](https://github.com/Zhefan-Xu/CERLAB-UAV-Autonomy) | Modular framework for UAV navigation, exploration, and inspection (simulation, mapping, detection, planning, control), tested in Gazebo, PX4 simulation, and real flights. Contributor. | C++, ROS, PX4, Gazebo |
-| [**[your-own-ros2-project]**](https://github.com/chrisuzuki62/REPO) | [One line + demo GIF + a result] | ROS2, C++ |
+| [**YKK AP Robotic Projects**](https://github.com/chrisuzuki62/REPO) | Modular code base that can be deplyed on various platforms for autonomous navigation that have been tested on UAV, Unitree GO2, AgileX Bunker, and custom swerve drive AMR. Also developed custom hexapod to climb vertical steel surfaces. | ROS2, C++ |
 
 > Where I'm not the repo owner, I list my contribution explicitly (see below) so it's clear what I built.
 
