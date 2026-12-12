@@ -27,7 +27,8 @@ I build autonomous robots with ROS and C++: UAV exploration and planning at CMU,
 ### My contributions
 - **global_planner:** co-developed the HIRE (Heuristic-based Incremental Probabilistic Roadmap Exploration) planner
 - **Autonomy framework:** worked on the planner, dynamic obstacle detector, and trajectory optimizer modules; helped make the system robust through extensive real flight testing
-- **Real flights:** many test flights in the lab and in a real tunnel in Otaru, Hokkaido, Japan [add flight count/platform if you have them]
+- **Real flights:** many test flights in the lab and in a real tunnel in Otaru, Hokkaido, Japan.
+- **YKK AP Projects:** Developed code base for Universal Robot Platform application and design and constructed two custom robots for factory usage. 
 
 ## Publications
 
