@@ -12,7 +12,7 @@ I build autonomous robots with ROS and C++: UAV exploration and planning at CMU,
 
 - **Planning and exploration:** sampling-based and heuristic planners (RRT, RRT*, PRM) for UAVs in unknown, dynamic environments
 - **Perception:** RGB-D dynamic obstacle detection and tracking, Octomap/voxel mapping
-- **Systems integration:** CAD (Fusion 360) through ROS/ROS2 and C++ to simulation, PX4, and real flights
+- **Systems integration:** CAD (Fusion 360) through ROS/ROS2 and C++ to simulation, PX4, and real flights/tests
 
 ## Featured projects
 
